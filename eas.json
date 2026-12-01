@@ -7,9 +7,7 @@
     "development": {
       "developmentClient": true,
       "distribution": "internal",
-      "env": {
-        "EXPO_PUBLIC_API_URL": "http://127.0.0.1:8000/api"
-      },
+      "environment": "development",
       "channel": "development"
     },
     "preview": {
@@ -17,9 +15,7 @@
         "buildType": "apk"
       },
       "distribution": "internal",
-      "env": {
-        "EXPO_PUBLIC_API_URL": "http://127.0.0.1:8000/api"
-      },
+      "environment": "preview",
       "channel": "preview"
     },
     "production": {
@@ -27,9 +23,7 @@
         "buildType": "app-bundle"
       },
       "autoIncrement": true,
-      "env": {
-        "EXPO_PUBLIC_API_URL": "http://127.0.0.1:8000/api"
-      },
+      "environment": "production",
       "channel": "production"
     }
   },

@@ -1,6 +1,7 @@
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import * as SecureStore from "expo-secure-store";
 import { Platform } from "react-native";
+import { API_BASE_URL } from "../constants/api";
 
 /* ============================================================
    ADMIN API CLIENT
@@ -35,9 +36,6 @@ const storage = {
     }
   },
 };
-
-const API_BASE_URL =
-  process.env.EXPO_PUBLIC_API_URL ?? "http://127.0.0.1:8000/api";
 
 const TOKEN_KEY = "kayora_admin_token";
 const TOKEN_EXPIRY_KEY = "kayora_admin_token_expiry";

@@ -83,12 +83,15 @@ npm install
 
 ### 3. Configure Environment Variables
 
-Create a `.env.local` file in the project root (if needed):
+Create a `.env` file in the project root (or copy `.env.example`) and set the API URL:
 
 ```env
-EXPO_PUBLIC_API_BASE_URL=https://api.kayora.com
-EXPO_PUBLIC_APP_ENV=development
+EXPO_PUBLIC_API_URL=https://kayora-backend.onrender.com
 ```
+
+The API client appends `/api` to this base URL. For Expo Build, set the same
+`EXPO_PUBLIC_API_URL` variable in the development, preview, and production
+environments in the Expo project dashboard; `.env` is intentionally ignored by Git.
 
 ### 4. Verify Installation
 
